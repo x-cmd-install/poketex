@@ -1,25 +1,3 @@
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: poketex
-  binname: poketex
-  visiblename: poketex
-  version: 1.17.0
-  origversion: 1.17.0-1
-  status: newest
-  summary: Simple Pokedex based on TUI
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: poketex
-  binname: poketex
-  visiblename: poketex
-  version: 1.17.0
-  origversion: 1.17.0-1
-  status: newest
-  summary: Simple Pokedex based on TUI
-  licenses:
-    - MIT
 - repo: arch
   subrepo: extra
   srcname: poketex
@@ -61,7 +39,18 @@
   summary: Simple Pokedex based on TUI
   licenses:
     - MIT
-- repo: parabola
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: poketex
+  binname: poketex
+  visiblename: poketex
+  version: 1.17.0
+  origversion: 1.17.0-1
+  status: newest
+  summary: Simple Pokedex based on TUI
+  licenses:
+    - MIT
+- repo: manjaro_unstable
   subrepo: extra
   srcname: poketex
   binname: poketex
